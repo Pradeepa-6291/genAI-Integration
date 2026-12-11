@@ -1,0 +1,8 @@
+streamlit
+pymupdf
+transformers
+sentence-transformers
+faiss-cpu
+huggingface_hub
+python-dotenv
+torch
